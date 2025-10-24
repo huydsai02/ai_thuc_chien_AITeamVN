@@ -1,0 +1,5 @@
+*.wav
+downloaded_images/
+images/
+__pycache__
+.env

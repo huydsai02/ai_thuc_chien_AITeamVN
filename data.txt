@@ -1,0 +1,94 @@
+{
+  "bai_hat_hoan_chinh": [
+    {
+      "phan": "Intro",
+      "thoi_luong_uoc_tinh": "20 giây",
+      "y_tuong_loi_bai_hat": "Mở đầu với không gian rộng lớn, gợi tả về buổi bình minh của một kỷ nguyên mới - kỷ nguyên số. Dữ liệu được ví như một nguồn năng lượng mới, một dòng chảy vô tận đang chờ được khai phá.",
+      "dinh_huong_am_nhac": "Bắt đầu với tiếng synth pad bay bổng, kết hợp với âm thanh piano điện tử (electric piano) tạo cảm giác hiện đại, huyền ảo. Tiết tấu chậm, gợi mở sự tò mò và kỳ vọng.",
+      "y_tuong_hinh_anh_video": "Hình ảnh trừu tượng của các dòng dữ liệu (data stream) phát sáng đang chuyển động trong không gian tối. Các hạt ánh sáng kết nối lại thành hình bản đồ Việt Nam. Lyric xuất hiện nhẹ nhàng, uyển chuyển như một phần của dòng chảy.",
+      "loi_bai_hat_hoan_chinh": "Bừng lên trong không gian, một bình minh mới gọi mời\nNgàn luồng dữ liệu, dòng năng lượng bất tận trôi",
+      "so_cau_hat": 2,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hát thì thầm, nhẹ nhàng, bay bổng như đang trôi trong không gian. Tạo cảm giác huyền ảo, mở đầu cho một điều lớn lao."
+    },
+    {
+      "phan": "Verse 1",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Nói về thực tại: thế giới đang ở ngã rẽ của thời đại, Việt Nam đứng trước cơ hội lịch sử. Dữ liệu không còn là con số vô tri mà đã trở thành 'tài nguyên', 'tư liệu sản xuất' quý giá.",
+      "dinh_huong_am_nhac": "Nhịp trống điện tử (electronic drum) vào nhẹ nhàng, tạo ra một mạch đi vững chắc. Giai điệu chính bắt đầu với giọng nam/nữ truyền cảm, rõ ràng. Âm bass điện tử (synth bass) tạo độ sâu.",
+      "y_tuong_hinh_anh_video": "Chuyển cảnh từ trừu tượng sang cụ thể. Hình ảnh các trung tâm dữ liệu hiện đại, máy chủ hoạt động, các chuyên gia làm việc. Chữ lyric chạy theo phong cách code hoặc hiển thị trên các màn hình giao diện công nghệ cao (UI).",
+      "loi_bai_hat_hoan_chinh": "Thế giới chuyển mình nơi giao thoa thời đại\nĐất nước trước vận hội, dang tay đón tương lai\nKhông còn là con số ngủ yên trong tĩnh tại\nDữ liệu hóa tài nguyên, từ khối óc, bàn tay.",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Giọng hát rõ lời, truyền cảm. Bắt đầu kể câu chuyện một cách tự tin, vững chãi. Nhấn vào các từ 'vận hội', 'tài nguyên' để thể hiện tầm quan trọng."
+    },
+    {
+      "phan": "Pre-Chorus",
+      "thoi_luong_uoc_tinh": "15 giây",
+      "y_tuong_loi_bai_hat": "Phần chuyển tiếp, xây dựng cảm xúc đi lên. Nhấn mạnh sự đồng lòng, quyết tâm 'kết nối trí tuệ', 'khai phá tiềm năng' để tạo ra giá trị mới.",
+      "dinh_huong_am_nhac": "Tiết tấu dồn dập hơn với tiếng vỗ tay điện tử (clap) và hi-hat. Thêm lớp nhạc cụ dây (strings) hoặc synth pad bay bổng để tạo sự căng tràn, hứa hẹn bùng nổ.",
+      "y_tuong_hinh_anh_video": "Các đoạn video tua nhanh (timelapse) cảnh thành phố phát triển, các dự án được xây dựng. Hình ảnh những bàn tay cùng chung sức, những cuộc họp sáng tạo. Hiệu ứng chữ phóng to dần, tạo sức nặng cho thông điệp.",
+      "loi_bai_hat_hoan_chinh": "Nào kết nối triệu trí tuệ Việt\nCùng khai phá những tiềm năng vô biên!",
+      "so_cau_hat": 2,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hát cao hơn một chút, dồn dập hơn. Cảm xúc bắt đầu dâng lên, thể hiện sự quyết tâm, kêu gọi."
+    },
+    {
+      "phan": "Chorus",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Điệp khúc bùng nổ, là tuyên ngôn mạnh mẽ. Sử dụng những từ khóa đắt giá: 'Kỷ nguyên số', 'vươn mình', 'mạch máu kinh tế', 'vì Việt Nam thịnh vượng'. Giai điệu phải bắt tai, hào hùng và dễ nhớ.",
+      "dinh_huong_am_nhac": "Tất cả các nhạc cụ chơi mạnh mẽ. Trống toàn bộ, bass uy lực, giai điệu chính được hỗ trợ bởi hợp xướng (choir) hoặc vocal layer để tạo cảm giác hoành tráng. Tiết tấu Pop-dance sôi động, lạc quan.",
+      "y_tuong_hinh_anh_video": "Lyric được thể hiện với font chữ lớn, đậm, hiệu ứng 3D ấn tượng. Nền là những hình ảnh flycam ngoạn mục về đất nước Việt Nam hiện đại, xen kẽ đồ họa chuyển động (motion graphics) thể hiện sự tăng trưởng kinh tế, công nghệ.",
+      "loi_bai_hat_hoan_chinh": "Ta kiến tạo Kỷ Nguyên Số, vươn mình ra thế giới\nĐể dòng chảy dữ liệu thành mạch máu không ngừng trôi\nThắp khát vọng bừng cháy, bằng niềm tin sáng ngời\nVì một Việt Nam hùng cường, vì một Việt Nam thịnh vượng muôn đời!",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hát với toàn bộ nội lực, dâng trào và tự hào. Giai điệu phải bay bổng, hùng tráng. Nhấn mạnh cụm từ 'Kỷ Nguyên Số' và 'Việt Nam thịnh vượng'."
+    },
+    {
+      "phan": "Verse 2",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Nói về sứ mệnh và giá trị cốt lõi: an toàn, sáng tạo, trách nhiệm, hợp tác. Nhắc đến hình ảnh 'Ngôi nhà chung của các Hiệp sĩ số', những con người tiên phong xây dựng nền móng dữ liệu 'đúng - đủ - sạch - sống'.",
+      "dinh_huong_am_nhac": "Năng lượng giảm nhẹ so với điệp khúc nhưng vẫn giữ nhịp độ. Giai điệu có sự biến tấu để tránh lặp lại. Có thể thêm một âm thanh synth mới để tạo sự tươi mới.",
+      "y_tuong_hinh_anh_video": "Hiển thị 4 giá trị cốt lõi bằng các icon đồ họa và chữ. Hình ảnh đội ngũ nhân sự của Hiệp hội, các hội viên đang hợp tác, trao đổi. Chữ lyric được lồng ghép vào các biểu đồ, sơ đồ minh họa sự phát triển.",
+      "loi_bai_hat_hoan_chinh": "Ngôi nhà chung hội tụ những Hiệp sĩ số tiên phong\nAn toàn - Sáng tạo - Trách nhiệm, ta chung một tấm lòng\nDựng nền móng vững chắc, từ nguồn dữ liệu trong\n\"Đúng - Đủ - Sạch - Sống\", gieo mầm cho những mùa vàng thành công.",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Giọng hát trở nên ấm áp hơn, thể hiện sự đoàn kết, tin cậy. Hát rõ ràng 4 giá trị cốt lõi và cụm từ 'Đúng - Đủ - Sạch - Sống' một cách rành mạch."
+    },
+    {
+      "phan": "Pre-Chorus",
+      "thoi_luong_uoc_tinh": "15 giây",
+      "y_tuong_loi_bai_hat": "Tương tự Pre-Chorus 1 nhưng với ca từ mạnh mẽ hơn, khẳng định niềm tin và con đường phía trước. 'Chung một khát vọng, vững bước tiên phong'.",
+      "dinh_huong_am_nhac": "Âm nhạc xây dựng lại cường độ, có thể thêm tiếng trống tom dồn dập để chuẩn bị cho điệp khúc lần hai, tạo cảm xúc mãnh liệt hơn.",
+      "y_tuong_hinh_anh_video": "Tốc độ hình ảnh và hiệu ứng chữ tăng lên. Sử dụng hiệu ứng 'glitch' nhẹ nhàng hoặc 'lens flare' để tạo điểm nhấn công nghệ, hướng về phía trước.",
+      "loi_bai_hat_hoan_chinh": "Chung một khát vọng lớn, vững vàng bước tiên phong\nViết tiếp trang sử mới, bằng nhiệt huyết, hành động!",
+      "so_cau_hat": 2,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Cường độ tăng mạnh trở lại, hát dứt khoát, đầy quyết tâm. Chuẩn bị cho sự bùng nổ của điệp khúc lần hai."
+    },
+    {
+      "phan": "Chorus",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Lặp lại điệp khúc, củng cố thông điệp cốt lõi. Lần này, cảm xúc phải mãnh liệt và tự hào hơn.",
+      "dinh_huong_am_nhac": "Điệp khúc lần hai được phối dày hơn, có thể thêm một lớp bè cao hoặc ad-lib (câu hát phiêu) để tăng sức nặng và cảm xúc.",
+      "y_tuong_hinh_anh_video": "Sử dụng những cảnh quay ấn tượng nhất, kết hợp hiệu ứng chữ bùng nổ, đồng bộ hoàn hảo với nhịp điệu. Logo của Hiệp hội có thể xuất hiện thoáng qua một cách tinh tế.",
+      "loi_bai_hat_hoan_chinh": "Ta kiến tạo Kỷ Nguyên Số, vươn mình ra thế giới\nĐể dòng chảy dữ liệu thành mạch máu không ngừng trôi\nThắp khát vọng bừng cháy, bằng niềm tin sáng ngời\nVì một Việt Nam hùng cường, vì một Việt Nam thịnh vượng muôn đời!",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hát mãnh liệt hơn lần đầu, có thể lên quãng tám hoặc thêm bè. Cảm xúc tự hào đạt đỉnh điểm."
+    },
+    {
+      "phan": "Bridge",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Đây là đoạn lắng đọng và trang trọng nhất. Khẳng định vai trò và danh xưng của tổ chức: 'Là ngọn cờ tiên phong, là cầu nối vững chắc, **Hiệp hội Dữ liệu Quốc gia** viết nên trang sử mới'.",
+      "dinh_huong_am_nhac": "Nhạc nền giảm đột ngột, chỉ còn tiếng piano và synth pad nhẹ nhàng. Giọng hát trở nên tình cảm, rõ lời. Sau đó, trống cinematic (trống lớn, vang) dồn lên từng nhịp, đẩy cảm xúc lên đỉnh điểm.",
+      "y_tuong_hinh_anh_video": "Màn hình tối lại, chỉ tập trung vào dòng chữ **'Hiệp hội Dữ liệu Quốc gia'** được hiển thị một cách trang trọng. Sau đó là những hình ảnh về lễ ra mắt Hiệp hội, khoảnh khắc các lãnh đạo và thành viên cùng nhau cam kết.",
+      "loi_bai_hat_hoan_chinh": "Là ngọn cờ dẫn lối, là cầu nối tương lai\nLà niềm tin hội tụ, vượt qua mọi chông gai\n**Hiệp hội Dữ liệu Quốc gia**, viết nên trang sử mới\nCho Tổ quốc bay cao, rạng danh khắp muôn nơi!",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hai câu đầu hát nhỏ lại, tình cảm, trang trọng. Đến câu 'Hiệp hội Dữ liệu Quốc gia', giọng hát phải vang lên mạnh mẽ, dõng dạc, đầy tự hào. Câu cuối cùng đẩy cảm xúc lên cao nhất, chuẩn bị cho đoạn kết."
+    },
+    {
+      "phan": "Outro",
+      "thoi_luong_uoc_tinh": "30 giây",
+      "y_tuong_loi_bai_hat": "Bùng nổ với điệp khúc cuối cùng, có thể lặp lại câu khẩu hiệu chính 2 lần. Kết thúc bằng một câu khẳng định mạnh mẽ như 'Việt Nam! Kiến tạo kỷ nguyên!'",
+      "dinh_huong_am_nhac": "Đây là phần hoành tráng nhất của bài hát. Tất cả các nhạc cụ chơi ở cường độ cao nhất, hợp xướng mạnh mẽ. Kết thúc bằng một nốt nhạc vang dài, dứt khoát và đầy tự hào.",
+      "y_tuong_hinh_anh_video": "Một montage nhanh gồm những khoảnh khắc ấn tượng nhất trong video. Hình ảnh lá cờ Việt Nam tung bay trên nền trời công nghệ số. Kết thúc bằng logo chính thức của Hiệp hội Dữ liệu Quốc gia hiện rõ trên màn hình cùng slogan hoặc website.",
+      "loi_bai_hat_hoan_chinh": "Vì một Việt Nam hùng cường, vì một Việt Nam thịnh vượng muôn đời!\nVì một Việt Nam hùng cường, vì một Việt Nam thịnh vượng muôn đời!\nViệt Nam!\nKiến tạo Kỷ nguyên!",
+      "so_cau_hat": 4,
+      "ghi_chu_cho_nhac_si_phoi_khi_va_ca_si": "Hát với tất cả sức lực, như một lời hô vang, có thể kết hợp với hợp xướng hoành tráng. Hai câu cuối cùng phải thật dứt khoát, mạnh mẽ và đầy kiêu hãnh. Nốt cuối cùng ngân dài và vang."
+    }
+  ]
+}
